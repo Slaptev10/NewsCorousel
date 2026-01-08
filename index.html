@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>NewsCarousel · Агрегатор</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-main">
+      <div class="logo">NewsCarousel</div>
+      <div class="live-pill">
+        <span class="live-dot"></span>
+        Live-лента
+      </div>
+    </div>
+    <div class="subtitle">
+      Персональная карусель свежих новостей: свайпайте, фильтруйте, находите главное за минуты.
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Панель управления -->
+    <section class="control-panel">
+      <div class="filters">
+        <button class="chip chip--active" data-filter="all">Все</button>
+        <button class="chip" data-filter="tech">Технологии</button>
+        <button class="chip" data-filter="career">Карьера</button>
+        <button class="chip" data-filter="city">Город</button>
+        <button class="chip" data-filter="games">Игры</button>
+      </div>
+
+      <div class="search-box">
+        <input
+          id="search-input"
+          type="text"
+          placeholder="Поиск по заголовку и описанию..."
+          autocomplete="off"
+        />
+      </div>
+    </section>
+
+    <!-- Статус / счётчик -->
+    <section class="status-bar">
+      <span id="status-count">4 материала</span>
+      <span id="status-filter">Фильтр: все категории</span>
+    </section>
+
+    <!-- Карусель -->
+    <section class="carousel">
+      <button class="nav-btn nav-btn--prev" aria-label="Предыдущая новость">‹</button>
+
+      <div class="carousel-window">
+        <div class="carousel-track" id="carousel-track">
+          <!-- Слайды из script.js -->
+        </div>
+      </div>
+
+      <button class="nav-btn nav-btn--next" aria-label="Следующая новость">›</button>
+    </section>
+
+    <!-- Точки -->
+    <div class="dots" id="dots"></div>
+
+    <!-- Подвал с подсказками -->
+    <section class="helper">
+      <div class="helper-title">Подсказки по управлению</div>
+      <ul class="helper-list">
+        <li>Свайпайте по слайдам на мобильных устройствах, используйте стрелки на десктопе.[web:62]</li>
+        <li>Клик по тегам и чипам фильтрует ленту по теме.</li>
+        <li>Поле поиска работает по заголовку и описанию новостей.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Демонстрационный новостной агрегатор с каруселью · Vanilla JS · Без внешних библиотек
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
